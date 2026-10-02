@@ -1,6 +1,6 @@
 [Tiếng Việt](Bảo-mật-và-quyền-riêng-tư) | **English**
 
-> Translated from Bảo-mật-và-quyền-riêng-tư (Vietnamese) for BK Study Desk 1.1.3.
+> Translated from Bảo-mật-và-quyền-riêng-tư (Vietnamese) for BK Study Desk 1.1.4.
 
 - Your password is typed only on the university SSO page; the app never reads it. If you choose **Save** when asked, WebView2 stores it encrypted on your PC for autofill.
 - The LMS token is encrypted with Windows DPAPI; cookies are encrypted by WebView2. Data lives in `%LOCALAPPDATA%`, readable only by your Windows account (plus SYSTEM and Administrators).
@@ -9,4 +9,4 @@
 - No server of its own, no analytics, no ads. GitHub is asked about new versions only if you allow it.
 - Update packages are verified with SHA-256; quizzes from other people have their HTML sanitized and run no scripts.
 
-Details: [PRIVACY.en.md](https://github.com/xeroz369/bk-study-desk/blob/main/PRIVACY.en.md) | Report a vulnerability: [SECURITY.en.md](https://github.com/xeroz369/bk-study-desk/blob/main/SECURITY.en.md).
+Details: [PRIVACY.md](https://github.com/xeroz369/bk-study-desk/blob/main/docs/en/PRIVACY.md) | Report a vulnerability: [SECURITY.md](https://github.com/xeroz369/bk-study-desk/blob/main/docs/en/SECURITY.md).

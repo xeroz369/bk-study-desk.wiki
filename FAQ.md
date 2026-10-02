@@ -1,6 +1,6 @@
 [Tiếng Việt](Câu-hỏi-thường-gặp) | **English**
 
-> Translated from Câu-hỏi-thường-gặp (Vietnamese) for BK Study Desk 1.1.3.
+> Translated from Câu-hỏi-thường-gặp (Vietnamese) for BK Study Desk 1.1.4.
 
 **Windows says "Windows protected your PC".**
 The GitHub installer isn't code-signed yet (a certificate costs a yearly fee). Select **More info** > **Run anyway**. This appears only once, when installing; later updates don't ask again. To make sure the file wasn't altered, compare its SHA-256 as described in [Installation](Installation).
@@ -27,4 +27,4 @@ Yes. Download `-Setup-arm64.exe`.
 Yes. Go to **Calendar** > **Timetable** > **Export calendar (.ics)**, save the file, then in Google Calendar open **Settings** > **Import & export** and choose that file. Importing into a separate calendar makes it easy to remove next term.
 
 **Where do I report a bug?**
-In [Issues](https://github.com/xeroz369/bk-study-desk/issues/new/choose). Don't paste passwords, student IDs or tokens. Report security vulnerabilities privately; see [SECURITY.en.md](https://github.com/xeroz369/bk-study-desk/blob/main/SECURITY.en.md). For private matters: [bkstudydesk@xerozsoft.com](mailto:bkstudydesk@xerozsoft.com).
+In [Issues](https://github.com/xeroz369/bk-study-desk/issues/new/choose). Don't paste passwords, student IDs or tokens. Report security vulnerabilities privately; see [SECURITY.md](https://github.com/xeroz369/bk-study-desk/blob/main/docs/en/SECURITY.md). For private matters: [bkstudydesk@xerozsoft.com](mailto:bkstudydesk@xerozsoft.com).
